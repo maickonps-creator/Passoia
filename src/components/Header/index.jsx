@@ -1,0 +1,15 @@
+
+
+function Header(){
+    return(
+        <header>
+            <img src="" alt="Logo marca da página" />
+            <ul>
+                <li>LOOKS</li>
+                <li>LANÇAMENTOS</li>
+                <li>NOVIDADE</li>
+            </ul>
+        </header>
+    )
+}
+export default Header
