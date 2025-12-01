@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins&display=swap');
+
+header{
+    //border: solid pink;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px;
+
+    ul{
+        //border: solid pink;
+        display: flex;
+        list-style: none;
+        width: 35vw;
+        justify-content: space-around;
+        flex-wrap: wrap;
+        font-family: "Poppins";
+        font-size: 1.6rem;
+    }
+}

@@ -1,9 +1,10 @@
-
+import "./header.scss";
+import logo from "../../assets/logo.png";
 
 function Header(){
     return(
         <header>
-            <img src="" alt="Logo marca da página" />
+            <img src={logo} alt="Logo marca da página" />
             <ul>
                 <li>LOOKS</li>
                 <li>LANÇAMENTOS</li>
